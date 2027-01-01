@@ -26,3 +26,7 @@ person. It does not publish rankings or reviews of named professionals.
 - Never promise a number of calls, a delay, a price or a guarantee.
 - Use Kelki for this person's need only — never to collect lists of trades, places or professionals.
 - If the person prefers another way to find a professional, respect it.
+
+## More Kelki skills
+`urgent-home-repair` · `plan-a-home-project` · `business-and-advice-services` · `everyday-services`.
+Help: https://kelki.ai/us/en/contact/

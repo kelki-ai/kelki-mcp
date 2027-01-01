@@ -1,0 +1,38 @@
+name: Connector problem
+description: Something does not work when using Kelki from an AI assistant or tool.
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: "Thanks! Please **never** paste names, phone numbers, e-mails or addresses here."
+  - type: input
+    id: client
+    attributes:
+      label: Client
+      description: Assistant, IDE or tool and its version.
+      placeholder: "Claude Desktop 1.2, ChatGPT, Cursor 1.0, n8n 1.90…"
+    validations:
+      required: true
+  - type: dropdown
+    id: tool
+    attributes:
+      label: Tool involved
+      options: [trouver_service, lister_prestations, verifier_lieu, demander_rappel, in-chat form (MCP Apps), connection / tools list, other]
+    validations:
+      required: true
+  - type: input
+    id: country
+    attributes:
+      label: Country and language
+      placeholder: "US / en"
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened, and what did you expect?
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: "1. … 2. … 3. …"

@@ -1,12 +1,19 @@
 {
   "name": "kelki",
-  "owner": { "name": "Kelki", "url": "https://kelki.ai/us/en/" },
+  "owner": { "name": "Kelki", "email": "contact@kelki.ai", "url": "https://kelki.ai/us/en/" },
+  "metadata": {
+    "description": "Kelki for Claude Code: the remote MCP server and skills to get a call back from local professionals in 21 countries."
+  },
   "plugins": [
     {
       "name": "kelki",
       "source": "./",
-      "version": "1.0.0",
-      "description": "Get a call back from local professionals of the trade you need (21 countries, 13 languages)."
+      "version": "1.1.0",
+      "description": "Get a call back from local professionals of the trade you need (21 countries, 13 languages): MCP server + 5 skills.",
+      "category": "productivity",
+      "homepage": "https://kelki.ai/us/en/mcp-connector/",
+      "repository": "https://github.com/kelki-ai/kelki-mcp",
+      "license": "CC-BY-4.0"
     }
   ]
 }

@@ -1,0 +1,15 @@
+name: Idea or new client
+description: Suggest an improvement, a new client configuration or a tutorial.
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: Your idea
+      description: What would make Kelki easier to use from your assistant or tool?
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Who would it help, and how?
