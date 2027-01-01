@@ -1,0 +1,9 @@
+{
+  "name": "kelki",
+  "version": "1.0.0",
+  "description": "Get a call back from local professionals of the trade you need (21 countries, 13 languages). Adds the Kelki MCP server and the find-a-local-pro skill.",
+  "author": { "name": "Kelki", "url": "https://kelki.ai/us/en/" },
+  "homepage": "https://kelki.ai/us/en/mcp-connector/",
+  "license": "CC-BY-4.0",
+  "keywords": ["local services", "professionals", "call back", "plumber", "electrician", "mcp"]
+}

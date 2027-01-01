@@ -1,0 +1,5 @@
+{
+  "servers": {
+    "kelki": { "type": "http", "url": "https://kelki.ai/mcp" }
+  }
+}

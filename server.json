@@ -1,0 +1,77 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "ai.kelki/kelki",
+  "title": "Kelki",
+  "description": "Free call-back requests to local pros of the trade you need. 21 countries, 13 languages.",
+  "version": "1.1.1",
+  "websiteUrl": "https://kelki.ai/us/en/mcp-connector/",
+  "icons": [
+    {
+      "src": "https://kelki.ai/assets/apple-touch-icon.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "180x180"
+      ]
+    },
+    {
+      "src": "https://kelki.ai/assets/favicon-512x512.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "512x512"
+      ]
+    },
+    {
+      "src": "https://kelki.ai/assets/favicon.svg",
+      "mimeType": "image/svg+xml",
+      "sizes": [
+        "any"
+      ]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://kelki.ai/mcp"
+    }
+  ],
+  "_meta": {
+    "io.modelcontextprotocol.registry/publisher-provided": {
+      "homepage": "https://kelki.ai/us/en/",
+      "documentation": "https://kelki.ai/us/en/mcp-connector/",
+      "documentation_fr": "https://kelki.ai/fr/fr/connecteur-mcp/",
+      "developer_portal": "https://kelki.ai/developers/en/",
+      "openapi": "https://kelki.ai/api/v1/openapi.json",
+      "server_card": "https://kelki.ai/mcp/server-card",
+      "a2a_agent_card": "https://kelki.ai/.well-known/agent-card.json",
+      "ard_manifest": "https://kelki.ai/.well-known/ard.json",
+      "privacy_policy": "https://kelki.ai/us/en/privacy-policy/",
+      "terms_of_use": "https://kelki.ai/us/en/terms-of-use/",
+      "contact": "contact@kelki.ai",
+      "countries": [
+        "FR",
+        "BE",
+        "CH",
+        "LU",
+        "US",
+        "GB",
+        "CA",
+        "AU",
+        "IE",
+        "NZ",
+        "DE",
+        "AT",
+        "NL",
+        "NO",
+        "DK",
+        "SE",
+        "FI",
+        "ES",
+        "IT",
+        "PT",
+        "IL"
+      ],
+      "authentication": "none",
+      "consent": "Requests reach professionals only after the person confirms by e-mail."
+    }
+  }
+}
